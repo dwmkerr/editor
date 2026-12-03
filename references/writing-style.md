@@ -89,6 +89,8 @@ Good:
 
 **Redundant numbering.** Numbering adds noise when layout already makes the items distinct. Use it when order or later reference matters.
 
+**Position labels the interface already shows.** A kicker such as "Stage 4 of 6", "Step 2" or "Part 3 of 5" above a heading repeats what the progress dots, the slide counter or the previous and next buttons already tell the reader. Cut it. Keep a kicker only when it carries something the heading does not, such as the section or topic name.
+
 **Overly formal academic tone.** Write for a colleague and use technical terms only when they improve precision.
 
 **Excessive exclamation marks.** Use at most one earned exclamation mark per section.
