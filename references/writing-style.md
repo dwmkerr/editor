@@ -28,6 +28,16 @@ Good:
 > We run both models in the same harness across two tasks, and each reviews the
 > other's work.
 
+**Follow-on fragments.** Do not follow a clear statement or bold lead-in with fragments that restate it, pad it or add a minor detail. Say the thing once in one plain sentence, or drop the item if the reader can infer it. This differs from X-not-Y and drumbeat cadence: the problem is the tacked-on text after the lead, not contrast or rhythm.
+
+Bad:
+> - **Stay Awake When Lid Closed.** Keep a closed MacBook running, for example as a server.
+> - **Event log** of lid open/close, sleep, wake and timers, with temperature and battery on each line.
+
+Good:
+> - Keep the Mac awake with the lid closed.
+> - Log lid, sleep, wake and timer events.
+
 **Cute labels as pseudo-insight.** Remove labels such as "why it travels", "the big idea" and "why it matters". State the point directly. See [examples and fixes](./cute-labels.md).
 
 **Precise counts as noise.** Omit tallies that readers can see or that will become stale.

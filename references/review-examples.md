@@ -107,6 +107,26 @@ After:
 > The idea bank also includes a reading list and an overnight agent that
 > gathers relevant news. Both are low-effort items, not role commitments.
 
+## Follow-on fragments
+
+A lead statement, often a bold label, is followed by one or more fragments that repeat it or add little. The lead was already clear, so the extra text distracts.
+
+Before:
+> - **Sleep After 1 / 2 / 4 hours or Never.** The menu bar counts down (`zzz 1h35`).
+> - **Stay Awake When Lid Closed.** Keep a closed MacBook running, for example as a server.
+> - **Warnings you can't miss.** Orange ⚠ for Never Sleep or lid-closed awake. Red when both are on, or the Mac is running hot.
+> - **Temperature and battery** in the menu, so you can check heat while the lid is shut.
+> - **Sleep at 10% Battery.** If Zzz is keeping the Mac awake, it lets it sleep before the battery runs out.
+> - **Event log** of lid open/close, sleep, wake and timers, with temperature and battery on each line.
+
+After:
+> - Set the Mac to sleep after 1, 2 or 4 hours, or never. The menu bar counts down until the Mac sleeps.
+> - Keep the Mac awake with the lid closed.
+> - The menu bar icon turns orange when the Mac will not sleep, and red when it is also running hot.
+> - The menu shows temperature and battery level.
+> - The Mac sleeps at 10% battery, even when Zzz is keeping it awake.
+> - Log lid, sleep, wake and timer events.
+
 ## Count-before-list
 
 Before:
