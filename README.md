@@ -56,7 +56,7 @@ The style rules and before-and-after examples live in `references/`. These refer
 
 ## WTF skill
 
-`/wtf` is a separate skill that re-explains the previous message in short, plain English without adding anything. The `--full-depth` install option discovers `editor`, `wtf` and `denoise`.
+`/wtf` is a separate skill that re-explains the previous message in short, plain English without adding anything. The `--full-depth` install option discovers `editor`, `wtf`, `denoise` and `terminal`.
 
 > "The bifurcation of authoritative and recursive resolution semantics, compounded by TTL-governed cache persistence, produces temporally heterogeneous DNS convergence."
 
@@ -67,6 +67,12 @@ becomes
 ## Denoise skill
 
 `/denoise` strips the patterns above from the previous message, pasted text or a file, along with commentary and filler: process narration, restated questions, signposting, closing summaries, generic offers and intensifiers. It deletes before it rewrites and keeps every fact, number, caveat and action. `/denoise path/to/file.md` writes the result back to the file.
+
+## Terminal skill
+
+`/terminal` stops long answers scrolling off the top of a terminal pane. It reads the pane size (from tmux when it is running, then `stty`, `tput` and `$COLUMNS`/`$LINES`), rewrites the previous answer to fit with room for your reply, and keeps later answers within the same budget. It makes a quick denoise pass first, drops headings, bold labels, nested bullets and wide tables, and offers the rest when an answer cannot fit.
+
+The reserve for the input box and your reply defaults to 12 rows. Set `TERM_SIZE_RESERVE` to change it.
 
 ## Customisation
 
@@ -117,7 +123,7 @@ npx skills add . --global --agent claude-code codex --full-depth
 
 `npx skills` installs to whichever agents it detects - Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode and Warp among them. `--all` installs every skill for every detected agent without prompting. Drop `--global` to install into the current project instead of the user directory.
 
-Re-run the same command to update after a change. To uninstall, run `npx skills remove --global editor wtf denoise`.
+Re-run the same command to update after a change. To uninstall, run `npx skills remove --global editor wtf denoise terminal`.
 
 Skills in `skills/` carry copies of the references they use, because each skill installs on its own. After editing `references/`, refresh the copies. CI also does this on every push and commits the result.
 

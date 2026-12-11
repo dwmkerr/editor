@@ -1,6 +1,6 @@
 # Denoise rules
 
-What to remove from a message and what to keep. Used by the `denoise` skill.
+What to remove from a message and what to keep. Used by the `denoise` and `terminal` skills.
 
 ## Remove
 
