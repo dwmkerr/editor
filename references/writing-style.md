@@ -30,6 +30,16 @@ Good:
 > We run both models in the same harness across two tasks, and each reviews the
 > other's work.
 
+**Tacked-on fragments.** Do not follow a clear statement with fragments that restate it, pad it or justify it when nobody asked. If a fragment carries information the reader needs, fold it into the sentence. Otherwise cut it, or drop the item if the reader can infer it. Cute labels covers the bold label at the start. This rule covers what comes after it. It differs from X-not-Y and drumbeat cadence because the problem is the extra text, not contrast or rhythm.
+
+Bad:
+> - **Stay Awake When Lid Closed.** Keep a closed MacBook running, for example as a server.
+> - **Event log** of lid open/close, sleep, wake and timers, with temperature and battery on each line.
+
+Good:
+> - Keep the Mac awake with the lid closed.
+> - Log lid, sleep, wake and timer events with the temperature and battery level at each one.
+
 **Cute labels as pseudo-insight.** Remove labels such as "why it travels", "the big idea" and "why it matters". State the point directly. See [examples and fixes](./cute-labels.md).
 
 **Precise counts as noise.** Omit tallies that readers can see or that will become stale.

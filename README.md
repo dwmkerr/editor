@@ -6,6 +6,7 @@ This repo documents the most egregious patterns out of AI writing and can help w
 - [**Needless surprise**](./references/needless-surprise.md) - hardly needs explaining, its classic Claude-ish: "I found the issue - **and the cause might surprise you.**"
 - **X-not-Y** - contrast used for punch where a plain statement is clearer: "It should provoke feedback, not look finished."
 - **Drumbeat cadence** - stacked fragments that read like a trailer: "One harness, two models, blind cross-review. Half-day timebox."
+- **Tacked-on fragments** - fragments after a clear statement that repeat it, pad it or justify it unasked: "**Stay Awake When Lid Closed.** Keep a closed MacBook running, for example as a server."
 - [**Cute labels**](./references/cute-labels.md) - a bolded tag standing in for the point (unless explicitly confirmed in a case such as this list).
 - **Mic-drop closers** - a short line asserting a universal truth to end a section: "That is where the real learning happens."
 - **Hype words** - unlock, supercharge, seamless, transform, 10x.
