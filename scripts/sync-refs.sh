@@ -11,6 +11,9 @@ shared=(
   "denoise:obnoxious-humility.md"
   "denoise:cute-labels.md"
   "denoise:denoise.md"
+  "terminal:denoise.md"
+  "terminal:obnoxious-humility.md"
+  "terminal:cute-labels.md"
 )
 
 for entry in "${shared[@]}"; do
