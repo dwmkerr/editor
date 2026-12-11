@@ -10,6 +10,7 @@ root="$(cd "$(dirname "$0")/.." && pwd)"
 shared=(
   "denoise:obnoxious-humility.md"
   "denoise:cute-labels.md"
+  "denoise:denoise.md"
 )
 
 for entry in "${shared[@]}"; do
