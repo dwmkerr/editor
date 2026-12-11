@@ -107,9 +107,9 @@ After:
 > The idea bank also includes a reading list and an overnight agent that
 > gathers relevant news. Both are low-effort items, not role commitments.
 
-## Follow-on fragments
+## Tacked-on fragments
 
-A lead statement, often a bold label, is followed by one or more fragments that repeat it or add little. The lead was already clear, so the extra text distracts.
+A clear statement is followed by fragments that repeat it, pad it or justify it when nobody asked. Fold in any fragment that carries information and cut the rest.
 
 Before:
 > - **Sleep After 1 / 2 / 4 hours or Never.** The menu bar counts down (`zzz 1h35`).
@@ -125,7 +125,7 @@ After:
 > - The menu bar icon turns orange when the Mac will not sleep, and red when it is also running hot.
 > - The menu shows temperature and battery level.
 > - The Mac sleeps at 10% battery, even when Zzz is keeping it awake.
-> - Log lid, sleep, wake and timer events.
+> - Log lid, sleep, wake and timer events with the temperature and battery level at each one.
 
 ## Count-before-list
 
